@@ -1,0 +1,21 @@
+# Generated data files (recreated by running generate_data.py)
+data/purplle.db
+data/dashboard_data.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Power BI
+*.pbix
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
